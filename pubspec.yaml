@@ -1,0 +1,46 @@
+name: pettah_pulse
+description: Pettah Shopping Guide App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI Packages
+  flutter_svg: ^2.0.9
+  cupertino_icons: ^1.0.6
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Navigation
+  go_router: ^13.0.1
+  
+  # Utilities
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.4
+  intl: ^0.18.1
+  
+  # Firebase - COMPATIBLE VERSIONS
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.5.0
+  firebase_storage: ^12.3.0
+  
+  # Image picker
+  image_picker: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "534178615302",
+    "project_id": "pettahpulse-2ed39",
+    "storage_bucket": "pettahpulse-2ed39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534178615302:android:52fc24d305d4b57d373387",
+        "android_client_info": {
+          "package_name": "com.example.pettahpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv2IxSuuj7gpP2VpKF98Eyrh_8nCPf_Ec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
